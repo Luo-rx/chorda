@@ -6,12 +6,12 @@
 
 **https://luo-rx.github.io/chorda/**
 
-![在线地址二维码](qrcode.png)
+[![在线地址二维码](qrcode.png)](https://luo-rx.github.io/chorda/)
 
 | 部署项 | 内容 |
 |---|---|
 | 部署平台 | GitHub Pages（静态站点托管） |
-| 仓库 | `Luo-ruixiang/chorda` |
+| 仓库 | `Luo-rx/chorda` |
 | 构建来源 | `main` 分支 / `/(root)` |
 | 入口文件 | `index.html` |
 | 状态 | 已上线，公网可访问，手机扫码即可体验 |
