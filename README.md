@@ -4,7 +4,7 @@
 
 ## 在线演示（已部署）
 
-**https://luo-ruixiang.github.io/chorda/**
+**https://Luo-ruixiang.github.io/chorda/**
 
 ![在线地址二维码](qrcode.png)
 
